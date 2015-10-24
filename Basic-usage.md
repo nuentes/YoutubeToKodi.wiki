@@ -9,7 +9,8 @@ This python script will create strm files, create metadata, and download images 
 
 # Known Issues:
 1. The developer doesn't know python
-2. episodes not automatically marked as watched after completion. I thought this would be resolved by adding the runtime field to the episode nfo file, but I was wrong
-3. There is no duration for short videos - at least on my skin, if the duration is under 1 minute, the duration appears as blank
-4. requires your own Google API Key
-5. Initial config isn't exactly a breeze
+2. Initial config isn't exactly a breeze
+3. requires your own Google API Key
+4. I can only get the 50 most recent uploads from a user (and I don't think there is any way around that)
+5. Episodes are not automatically marked as watched after completion. I thought this would be resolved by adding the runtime field to the episode nfo file, but I was wrong.
+6. There is no duration for short videos - at least on my skin, if the duration is under 1 minute, the duration appears as blank
