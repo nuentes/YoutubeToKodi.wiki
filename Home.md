@@ -2,7 +2,7 @@ This python script will create strm files, create metadata, and download images 
 
 # How to use it:
 1. Place the python script anywhere on your server or PC (it is NOT a Kodi add-on... yet)
-2. add Youtube UserID's and/or channel ID's into the text file (new line for each channel)
+2. add Youtube UserID's OR channelID's OR playlistID's into the text file (new line for each channel).  If it is a playlist, you must start the line with a plus sign
 3. Edit the user config section of the script to input: Google API Key (required), refresh interval (required), Destination for the files (required), your personal youtube ChannelID (optional)
 4. run the script
 5. While that's running, add the Destination Directory as a source to Kodi, and set it to scan as a TV show using local data
